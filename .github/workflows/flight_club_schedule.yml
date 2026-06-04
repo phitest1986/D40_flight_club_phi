@@ -1,4 +1,4 @@
-name: Flight Club Email Blast
+name: Flight Club Email
 
 on:
   schedule:
