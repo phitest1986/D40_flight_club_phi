@@ -1,0 +1,7 @@
+# Auto detect text files and perform LF normalization.
+# This file is automatically created by github to make the app cross-platformed.
+# This tells GitHub: "Hey, automatically normalize the line endings so
+# Windows, Mac, and Linux users can work together without file conflicts."
+# Usually has a single line inside it that says * text=auto.
+
+* text=auto
